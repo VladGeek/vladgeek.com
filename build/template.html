@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}} — vladgeek.com</title>
+  <meta name="description" content="{{summary}}">
+  <link rel="canonical" href="{{url}}">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="vladgeek.com">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{summary}}">
+  <meta property="og:url" content="{{url}}">
+  <meta property="og:image" content="https://vladgeek.com/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="article:published_time" content="{{date}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-css1ss5YmmT8CWiSZQ0Iw9ueISQ1Ql3dfOaVdx+s3dY='; style-src 'self'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; connect-src 'self'; form-action 'self'; base-uri 'none'">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <script>
+    (function () {
+      var t;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      var r = document.documentElement;
+      r.setAttribute("data-theme", t);
+      r.style.colorScheme = t; // data-theme means nothing until style.css lands
+      r.classList.add("js");
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/theme.js" defer></script>
+  <script src="/js/clips.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="site-name" href="/">~/vlad</a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="/">home</a></li>
+        <li><a href="/blog.html" aria-current="page">blog</a></li>
+        <li><a href="/about.html">about</a></li>
+        <li><button class="theme-toggle" id="theme-toggle" type="button">dark</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <article>
+      <header>
+        <p class="kicker">~/blog</p>
+        <h1>{{title}}</h1>
+        <p class="post-meta"><time datetime="{{date}}">{{dateText}}</time></p>
+      </header>
+      <div class="prose">
+{{body}}
+      </div>
+    </article>
+
+    <p class="trailing-note"><a href="/blog.html">&larr; all posts</a></p>
+  </main>
+</body>
+</html>
