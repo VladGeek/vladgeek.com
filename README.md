@@ -1,5 +1,6 @@
 # vladgeek.com
 
-My personal website with a blog and a small terminal easter egg.
+My personal website with a blog about my temporary answers to big questions.
 
-Built with the help of Claude - I don't care enough about frontend to do it by myself.
+Plain HTML, CSS and JavaScript.
+Built with the help from Claude as I care more about what's written here than about the frontend.
