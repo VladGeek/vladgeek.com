@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vlad's house on the web — CS student. Blog, notes, and a small terminal.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="vladgeek.com">
+  <meta property="og:title" content="Vlad — vladgeek.com">
+  <meta property="og:description" content="Temporary answers to big questions">
+  <meta property="og:image" content="https://vladgeek.com/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-css1ss5YmmT8CWiSZQ0Iw9ueISQ1Ql3dfOaVdx+s3dY='; style-src 'self'; img-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'">
+  <title>Vlad — vladgeek.com</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <script>
+    (function () {
+      var t;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      var r = document.documentElement;
+      r.setAttribute("data-theme", t);
+      r.style.colorScheme = t; // data-theme means nothing until style.css lands
+      r.classList.add("js");
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="site-name" href="index.html">~/vlad</a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="index.html" aria-current="page">home</a></li>
+        <li><a href="blog.html">blog</a></li>
+        <li><a href="about.html">about</a></li>
+        <li><button class="theme-toggle" id="theme-toggle" type="button">dark</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <p class="kicker">vladgeek.com</p>
+    <h1>Hi, I'm Vlad.</h1>
+    <p class="lede">My house on the web.</p>
+
+    <p>I'm a Computer Science graduate, currently doing an internship and planning the next chapters of my life.</p>
+
+    <p>Read <a href="blog.html">what I've written</a>, or learn something
+      <a href="about.html">about me</a>.</p>
+
+    <h2>Elsewhere</h2>
+    <ul class="link-row">
+      <li><a href="mailto:vlad@vladgeek.com">email</a></li>
+      <li><a href="https://t.me/vladgeek" rel="noopener noreferrer">telegram</a></li>
+      <li><a href="https://github.com/VladGeek" rel="noopener noreferrer">github</a></li>
+      <li><a href="https://www.linkedin.com/in/vlad-rybin/" rel="noopener noreferrer">linkedin</a></li>
+    </ul>
+
+    <section class="terminal" aria-label="Interactive terminal (easter egg)">
+      <div class="terminal-output" id="terminal-output" role="log" aria-live="polite"></div>
+      <form class="terminal-form" id="terminal-form">
+        <label class="terminal-prompt" for="terminal-input">visitor@vladgeek:~$</label>
+        <input class="terminal-input" id="terminal-input" type="text"
+               autocomplete="off" autocapitalize="off" spellcheck="false"
+               enterkeyhint="send">
+      </form>
+    </section>
+  </main>
+
+  <script src="js/terminal.js" defer></script>
+</body>
+</html>

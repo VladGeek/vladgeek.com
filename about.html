@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vlad">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="vladgeek.com">
+  <meta property="og:title" content="Vlad — vladgeek.com">
+  <meta property="og:description" content="Temporary answers to big questions">
+  <meta property="og:image" content="https://vladgeek.com/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-css1ss5YmmT8CWiSZQ0Iw9ueISQ1Ql3dfOaVdx+s3dY='; style-src 'self'; img-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'">
+  <title>About — vladgeek.com</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <script>
+    (function () {
+      var t;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      var r = document.documentElement;
+      r.setAttribute("data-theme", t);
+      r.style.colorScheme = t; // data-theme means nothing until style.css lands
+      r.classList.add("js");
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="site-name" href="index.html">~/vlad</a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="index.html">home</a></li>
+        <li><a href="blog.html">blog</a></li>
+        <li><a href="about.html" aria-current="page">about</a></li>
+        <li><button class="theme-toggle" id="theme-toggle" type="button">dark</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <p class="kicker">~/about</p>
+    <h1>About</h1>
+    <p class="lede">The longer story.</p>
+
+    <h2>Personal</h2>
+    <p class="tight">I'm interested in AI, robotics, personal finance and privacy.</p>
+
+    <h2>Academic</h2>
+    <p class="tight">I graduated with a Bachelor's in Computer Science from Sapienza University of Rome.</p>
+    <p class="tight">I spent an exchange semester at the Technical University of Munich.</p>
+    <p>My goal is now to specialize in AI and Robotics.</p>
+
+    <h2>Now</h2>
+    <p>Doing an internship in Rome.</p>
+
+    <h2>Contact</h2>
+    <p class="tight">The inbox is always open:
+      <a href="mailto:vlad@vladgeek.com">vlad@vladgeek.com</a> or
+      <a href="https://t.me/vladgeek" rel="noopener noreferrer">Telegram</a>
+      if it's quick.</p>
+    <p>I'll publish my projects on
+      <a href="https://github.com/VladGeek" rel="noopener noreferrer">GitHub</a>,
+      my work and academic achievements on
+      <a href="https://www.linkedin.com/in/vlad-rybin/" rel="noopener noreferrer">LinkedIn</a>.</p>
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-css1ss5YmmT8CWiSZQ0Iw9ueISQ1Ql3dfOaVdx+s3dY='; style-src 'self'; img-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'">
+  <title>404 — vladgeek.com</title>
+  <!-- Absolute paths throughout: this page is served from any URL depth. -->
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <script>
+    (function () {
+      var t;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      var r = document.documentElement;
+      r.setAttribute("data-theme", t);
+      r.style.colorScheme = t; // data-theme means nothing until style.css lands
+      r.classList.add("js");
+    })();
+  </script>
+  <link rel="stylesheet" href="/css/style.css">
+  <script src="/js/theme.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="site-name" href="/">~/vlad</a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="/index.html">home</a></li>
+        <li><a href="/blog.html">blog</a></li>
+        <li><a href="/about.html">about</a></li>
+        <li><button class="theme-toggle" id="theme-toggle" type="button">dark</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <p class="kicker">~/somewhere</p>
+    <h1>404: no such file or directory</h1>
+    <p class="muted">Whatever used to be here isn't, or never was.</p>
+    <p><code>cd <a href="/">~</a></code> to go home.</p>
+  </main>
+</body>
+</html>

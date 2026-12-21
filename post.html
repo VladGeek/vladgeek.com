@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A post from Vlad's blog.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="vladgeek.com">
+  <meta property="og:title" content="Vlad — vladgeek.com">
+  <meta property="og:description" content="Temporary answers to big questions">
+  <meta property="og:image" content="https://vladgeek.com/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="color-scheme" content="light dark">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-css1ss5YmmT8CWiSZQ0Iw9ueISQ1Ql3dfOaVdx+s3dY=' https://cdn.jsdelivr.net; style-src 'self'; img-src 'self' data: https://i.ytimg.com; frame-src https://www.youtube-nocookie.com; connect-src 'self'; form-action 'self'; base-uri 'none'">
+  <title>Post — vladgeek.com</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <script>
+    (function () {
+      var t;
+      try { t = localStorage.getItem("theme"); } catch (e) {}
+      if (t !== "light" && t !== "dark") {
+        t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      }
+      var r = document.documentElement;
+      r.setAttribute("data-theme", t);
+      r.style.colorScheme = t; // data-theme means nothing until style.css lands
+      r.classList.add("js");
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/theme.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="site-name" href="index.html">~/vlad</a>
+    <nav aria-label="Site">
+      <ul class="site-nav">
+        <li><a href="index.html">home</a></li>
+        <li><a href="blog.html" aria-current="page">blog</a></li>
+        <li><a href="about.html">about</a></li>
+        <li><button class="theme-toggle" id="theme-toggle" type="button">dark</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <article>
+      <header>
+        <p class="kicker">~/blog</p>
+        <h1 id="post-title">Loading…</h1>
+        <p class="post-meta"><time id="post-date"></time></p>
+      </header>
+      <div class="prose" id="post-body"></div>
+    </article>
+
+    <p class="trailing-note"><a href="blog.html">&larr; all posts</a></p>
+  </main>
+
+  <!-- marked is pinned by hash: if the CDN file changes it's refused and
+       post.js shows raw Markdown. New hash for a new version:
+       curl -s <url> | openssl dgst -sha384 -binary | openssl base64 -A -->
+  <script src="https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js"
+          integrity="sha384-H+hy9ULve6xfxRkWIh/YOtvDdpXgV2fmAGQkIDTxIgZwNoaoBal14Di2YTMR6MzR"
+          crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
+  <script src="posts/manifest.js" defer></script>
+  <script src="js/post.js" defer></script>
+  <script src="js/clips.js" defer></script>
+</body>
+</html>
